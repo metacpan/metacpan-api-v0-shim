@@ -212,12 +212,12 @@ DISTRIBUTIONS
       Module::Build::Tiny 0.035
       URI::Escape 0
       perl 5.008001
-  Cpanel-JSON-XS-4.81
-    pathname: R/RU/RURBAN/Cpanel-JSON-XS-4.81.tar.gz
+  Cpanel-JSON-XS-4.83
+    pathname: R/RU/RURBAN/Cpanel-JSON-XS-4.83.tar.gz
     provides:
-      Cpanel::JSON::XS 4.81
-      Cpanel::JSON::XS::Boolean 4.81
-      Cpanel::JSON::XS::Type 4.81
+      Cpanel::JSON::XS 4.83
+      Cpanel::JSON::XS::Boolean 4.83
+      Cpanel::JSON::XS::Type 4.83
     requirements:
       Carp 0
       Config 0
@@ -970,16 +970,16 @@ DISTRIBUTIONS
       perl 5.012
       strict 0
       warnings 0
-  HTML-Parser-3.86
-    pathname: O/OA/OALDERS/HTML-Parser-3.86.tar.gz
+  HTML-Parser-3.87
+    pathname: O/OA/OALDERS/HTML-Parser-3.87.tar.gz
     provides:
-      HTML::Entities 3.86
-      HTML::Filter 3.86
-      HTML::HeadParser 3.86
-      HTML::LinkExtor 3.86
-      HTML::Parser 3.86
-      HTML::PullParser 3.86
-      HTML::TokeParser 3.86
+      HTML::Entities 3.87
+      HTML::Filter 3.87
+      HTML::HeadParser 3.87
+      HTML::LinkExtor 3.87
+      HTML::Parser 3.87
+      HTML::PullParser 3.87
+      HTML::TokeParser 3.87
     requirements:
       Carp 0
       Exporter 0
@@ -2321,11 +2321,11 @@ DISTRIBUTIONS
       ExtUtils::MakeMaker 0
       Scalar::Util 0
       perl 5.006
-  Sereal-Decoder-7.003
-    pathname: Y/YV/YVES/Sereal-Decoder-7.003.tar.gz
+  Sereal-Decoder-7.009
+    pathname: Y/YV/YVES/Sereal-Decoder-7.009.tar.gz
     provides:
-      Sereal::Decoder 7.003
-      Sereal::Decoder::Constants 7.003
+      Sereal::Decoder 7.009
+      Sereal::Decoder::Constants 7.009
       Sereal::Performance undef
     requirements:
       Devel::CheckLib 1.16
@@ -2333,16 +2333,16 @@ DISTRIBUTIONS
       ExtUtils::ParseXS 2.21
       XSLoader 0
       perl 5.014
-  Sereal-Encoder-7.003
-    pathname: Y/YV/YVES/Sereal-Encoder-7.003.tar.gz
+  Sereal-Encoder-7.009
+    pathname: Y/YV/YVES/Sereal-Encoder-7.009.tar.gz
     provides:
-      Sereal::Encoder 7.003
-      Sereal::Encoder::Constants 7.003
+      Sereal::Encoder 7.009
+      Sereal::Encoder::Constants 7.009
     requirements:
       Devel::CheckLib 1.16
       ExtUtils::MakeMaker 7.0
       ExtUtils::ParseXS 2.21
-      Sereal::Decoder 7.003
+      Sereal::Decoder 7.009
       XSLoader 0
       perl 5.014
   Specio-0.53
